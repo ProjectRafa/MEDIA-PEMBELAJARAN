@@ -19,7 +19,7 @@
           <option name="logo_enabled" value="true">
             <options>
               <option name="logo_url" value="story_content\5cE1QCecIS7_DX1024_DY1024.swf" />
-              <option name="html5_logo_url" value="mobile/6DgSGMQW3in.png" />
+              <option name="html5_logo_url" value="mobile/684s3dOgmjb.png" />
             </options>
           </option>
           <option name="sidebar_enabled" value="true">
@@ -36,9 +36,9 @@
               <listitem name="transcript" value="false" group="sidebar" />
             </listitems>
           </optionlist>
-          <option name="time_enabled" value="false">
+          <option name="time_enabled" value="true">
             <options>
-              <option name="time_format" value="" />
+              <option name="time_format" value="totalelapsed" />
             </options>
           </option>
           <option name="video_enabled" value="false">
@@ -1294,16 +1294,14 @@
             <slidelink slideid="_player.6UWhciIyIp6.6b9OnIpKzOl" displaytext="Slide 1" expand="false" type="slide" />
             <slidelink slideid="_player.6UWhciIyIp6.5VDhGZJTURK" displaytext="Slide 2" expand="false" type="slide" />
             <slidelink slideid="_player.6UWhciIyIp6.6d5Br8ORrw3" displaytext="Slide 3" expand="false" type="slide" />
-            <slidelink slideid="_player.6UWhciIyIp6.5ejJF6Viygn" displaytext="Slide 4" expand="false" type="slide" />
-          </links>
-        </slidelink>
-        <slidelink slideid="_player.63FbhpPMq76" displaytext="Scene 2" expand="true" type="slide">
-          <links>
-            <slidelink slideid="_player.63FbhpPMq76.6VgxzsoD3C4" displaytext="Slide 1" expand="false" type="slide" />
-            <slidelink slideid="_player.63FbhpPMq76.6hiZvUYXSK4" displaytext="Slide 3" expand="false" type="slide" />
-            <slidelink slideid="_player.63FbhpPMq76.5VZk6AeSqOg" displaytext="Slide 4" expand="false" type="slide" />
-            <slidelink slideid="_player.63FbhpPMq76.5pM91slSI9z" displaytext="DIMANAKAH DAJJAL TURUN?" expand="false" type="slide" />
-            <slidelink slideid="_player.63FbhpPMq76.6nocgoa3e0m" displaytext="LISTRIK TERMASUK GELOMBANG" expand="false" type="slide" />
+            <slidelink slideid="_player.6UWhciIyIp6.6YXopjtU25a" displaytext="SLIDE 4" expand="false" type="slide" />
+            <slidelink slideid="_player.6UWhciIyIp6.5ejJF6Viygn" displaytext="Slide 5" expand="false" type="slide" />
+            <slidelink slideid="_player.6UWhciIyIp6.6VgxzsoD3C4" displaytext="Slide 1" expand="false" type="slide" />
+            <slidelink slideid="_player.6UWhciIyIp6.6nocgoa3e0m" displaytext="LISTRIK TERMASUK GELOMBANG" expand="false" type="slide" />
+            <slidelink slideid="_player.6UWhciIyIp6.5pM91slSI9z" displaytext="DIMANAKAH DAJJAL TURUN?" expand="false" type="slide" />
+            <slidelink slideid="_player.6UWhciIyIp6.66UuGWF7WhW" displaytext="APAKAH RAFA GANTENG" expand="false" type="slide" />
+            <slidelink slideid="_player.6UWhciIyIp6.6lDgkPoj2Iq" displaytext="Slide 4" expand="false" type="slide" />
+            <slidelink slideid="_player.6UWhciIyIp6.5ornMU833At" displaytext="SLIDE 6" expand="false" type="slide" />
           </links>
         </slidelink>
       </links>
